@@ -6,11 +6,9 @@
   * [rainer.sawitzki@gmail.com](mailto:rainer.sawitzki@gmail.com)
 * Seminarzeiten:
 
-  * Dienstag
-
+  * Donnerstag
     * 9:00 - 16:45 mit Pausen 10:30 - 10:45, 12:15 - 13:00 und 14:30-14:45
-  * Mittwoch
-
+  * Freitag
     * 8:30 - 14:45 mit Pausen 10:30 - 10:45 und 12:15 - 13:00
 * Ablauf
 
