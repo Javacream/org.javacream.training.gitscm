@@ -7,7 +7,7 @@
 * Seminarzeiten:
 
   * Donnerstag
-    * 9:00 - 16:45 mit Pausen 10:30 - 10:45, 12:15 - 13:00 und 14:30-14:45
+    * 9:00 - 16:45 mit Pausen 10:30 - 10:45, 12:45 - 13:30 und 15:00-15:15
   * Freitag
     * 8:30 - 14:45 mit Pausen 10:30 - 10:45 und 12:15 - 13:00
 * Ablauf
