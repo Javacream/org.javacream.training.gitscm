@@ -1,4 +1,4 @@
-# Durchführung für Landesamt für Geoinformationen vom 15.12.2026 – 16.12.2026
+# Durchführung für Landesamt für Geoinformationen vom 17.12.2026 – 18.12.2026
 
 * Referent
 
